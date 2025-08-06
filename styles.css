@@ -1,0 +1,109 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #ffffff;
+  margin: 0;
+  padding: 20px;
+  color: #000000;
+}
+
+.main-container {
+  max-width: 800px;
+  margin: auto;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 30px;
+  background-color: #ada9a9;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.profile-img {
+  width: 128px;
+  height: 128px;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-right: 20px;
+  border: 2px solid #ccc;
+}
+
+.header-text h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.header-text h2 {
+  margin: 5px 0;
+  font-weight: normal;
+  color: #000000;
+}
+
+.quote {
+  font-style: italic;
+  color: #161515;
+}
+
+.contact-info p {
+  margin: 3px 0;
+  font-size: 14px;
+  color: #444;
+}
+
+.card {
+  background-color: #ada9a9;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.card h2 {
+  margin-top: 0;
+  color: #0e0e0e;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 10px;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px dashed #eee;
+}
+
+.info-row label {
+  font-weight: bold;
+}
+
+.education-block {
+  margin-bottom: 15px;
+}
+
+.education-block h4 {
+  margin: 10px 0 5px;
+  color: #444;
+}
+
+.download-btn {
+  background: linear-gradient(to right, #02420a, #02420a);
+  color: rgb(255, 255, 255);
+  font-size: 16px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.download-btn:hover {
+  background: linear-gradient(to right, #02420a, #02420a);
+  transform: scale(1.05);
+}
+
+
+
+
+

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gio Resume</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="main-container">
+
+    <header class="header">
+      <img src="pic/Biag Godwin G..png" alt="My Profile Picture" class="profile-img">
+      <div class="header-text">
+        <h1>Godwin G. Biag</h1>
+        <h2>BSIT-3C</h2>
+        <h3 class="quote">"Mr B"</h3>
+        <div class="contact-info">
+          <p>Email: godwin.guiang.biag@gmail.com</p>
+          <p>Phone: 09505743232</p>
+        </div>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>About Me</h2>
+      <p>
+        I am Godwin Biag, a third-year Bachelor of Science in Information Technology student at Dominican College of Tarlac.
+        I am passionate about learning technology, including programming, computer systems, and software development. I am committed to improving my skills for a career in the IT industry.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Personal Data</h2>
+      <div class="info-row"><label>Age:</label><span>20</span></div>
+      <div class="info-row"><label>Gender:</label><span>Male</span></div>
+      <div class="info-row"><label>Birthday:</label><span>September 19, 2004</span></div>
+      <div class="info-row"><label>Birthplace:</label><span>Cristo Rey, Capas, Tarlac</span></div>
+      <div class="info-row"><label>Nationality:</label><span>Filipino</span></div>
+   
+    </section>
+
+    <section class="card">
+      <h2>Education</h2>
+      <div class="education-block">
+        <h4>Primary</h4>
+        <p><strong>Asian Pacific Christian School</strong></p>
+        <p>2016</p>
+      </div>
+      <div class="education-block">
+        <h4>Secondary</h4>
+        <p><strong>Dominican College of Tarlac</strong></p>
+        <p>2023</p>
+      </div>
+      <div class="education-block">
+        <h4>College</h4>
+        <p><strong>Dominican College of Tarlac</strong></p>
+        <p>Current</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML, CSS, JavaScript</li>
+        <li>Research</li>
+        <li>Basic Python Programming</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Projects / Experience</h2>
+      <ul>
+        <li>SAD Project</li>
+        <li>Case Study</li>
+        <li>Work Immersion</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Contact Me</h2>
+      <form onsubmit="return false;">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+
+        <button type="submit" onclick="alert('Message sent!')">Send</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Comments</h2>
+      <form onsubmit="addComment(); return false;">
+        <label for="name">Name:</label>
+        <input type="text" id="name" required>
+
+        <label for="comment">Comment:</label>
+        <textarea id="comment" rows="3" required></textarea>
+
+        <button type="submit">Submit</button>
+      </form>
+      <div id="commentDisplay"></div>
+    </section>
+
+    <div class="card download-resume">
+      <a href="Godwin_Biag_Resume.pdf" download>
+        <button class="download-btn">Download Resume</button>
+      </a>
+    </div>
+
+  </div>
+</body>
+</html>
